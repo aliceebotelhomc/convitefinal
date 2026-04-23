@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite 😏</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f5f5f5;
+  padding: 20px;
+}
+img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 15px;
+}
+button {
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  background: #ff7a18;
+  color: white;
+  border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Aline Castro 😏</h2>
+
+<img src="foto.jpg">
+
+<p>Tenho um convite pra você...</p>
+
+<button onclick="mostrar()">Ver 🎯</button>
+
+<div id="msg" style="display:none;">
+<p>
+🎣 Duze Pesqueiro <br>
+📅 09 e 10 de maio <br><br>
+✔ Você <br>
+✔ Eu <br>
+✔ Tiquin 🐶 VIP<br><br>
+Faltam: <span id="contador"></span>
+</p>
+
+<button onclick="aceitar()">ACEITO 😍</button>
+</div>
+
+<script>
+function mostrar(){
+document.getElementById("msg").style.display="block";
+}
+
+var data=new Date("May 9, 2026").getTime();
+
+setInterval(function(){
+var agora=new Date().getTime();
+var dias=Math.floor((data-agora)/(1000*60*60*24));
+document.getElementById("contador").innerHTML=dias+" dias 😍";
+},1000);
+
+function aceitar(){
+window.location.href="https://wa.me/5531996708542?text=eu%20aceito%20😏🎣";
+}
+</script>
+
+</body>
+</html>
